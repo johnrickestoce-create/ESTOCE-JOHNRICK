@@ -1,0 +1,23 @@
+a <- 5
+b<- 1.2
+c <- TRUE
+d <- "John"
+e <- 9i + 2
+
+class(a)
+class(b)
+class(c)
+class(d)
+class(e)
+
+seq(10)
+#or
+x <- (1:10)
+
+x [x != 5]
+
+seq(from=1, to=500, by=50)
+#rep("I LOVE YOU", 1000)
+
+fruits <- c("apple","banana","carrot")
+fruits
